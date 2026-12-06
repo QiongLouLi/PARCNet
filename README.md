@@ -24,11 +24,14 @@ This repository is the official implementation of the paper **PARCNet: Phase-Awa
 If you find this repository useful for your research, please consider citing our paper:
 
 ```bibtex
-@article{parcnet,
-  title   = {PARCNet: Phase-Aware Residual Correction Network for Efficient Multivariate Time Series Forecasting},
-  author  = {Li, Ziqiong and ...},
-  journal = {Knowledge-Based Systems},
-  year    = {2026}
+@article{li2026parcnet,
+  title={PARCNet: Phase-aware residual correction network for efficient multivariate time series forecasting},
+  author={Li, Ziqiong and Chai, Heyu and Song, Zhangyao and Liu, Shengjun and Liu, Xinru},
+  journal={Knowledge-Based Systems},
+  volume={348},
+  pages={116370},
+  year={2026},
+  publisher={Elsevier}
 }
 ```
 
